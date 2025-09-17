@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repositorio - Base de Datos II</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside id="sidebar" class="closed">
+        <div class="sidebar-header">
+            <img src="logo_universidad.png" alt="Logo UPLA" class="logo">
+            <div class="sidebar-title">
+                <h3>Base de Datos II</h3>
+                <p>Universidad Peruana Los Andes</p>
+            </div>
+        </div>
+
+        <div class="user-profile">
+            <p class="profile-title">Estudiante</p>
+            <p class="creator-name">Cristopher Valentino Tapia Espiritu</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <div id="login-form-container" class="hidden">
+                <h4>Iniciar Sesión</h4>
+                <form id="login-form" class="login-form">
+                    <input type="text" id="username" name="username" placeholder="Usuario" required>
+                    <input type="password" id="password" name="password" placeholder="Contraseña" required>
+                    <button type="submit" class="login-button">Ingresar</button>
+                    <p id="error-message" class="error-message"></p>
+                </form>
+            </div>
+            
+            <button id="show-login-btn" class="sidebar-button">👤 Iniciar Sesión</button>
+            
+            <div id="user-session" class="hidden user-session-info">
+                <p>Bienvenido, <strong id="logged-in-user"></strong></p>
+                <button id="logout-btn" class="sidebar-button logout">🚪 Cerrar Sesión</button>
+            </div>
+        </nav>
+
+        <div class="sidebar-resources">
+            <h4>Recursos</h4>
+            <a href="#" class="sidebar-link">Guía del Curso</a>
+            <a href="#" class="sidebar-link">Documentación</a>
+        </div>
+
+        <div class="sidebar-footer">
+            <div class="theme-switcher">
+                <span>Modo Claro</span>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>
+    </aside>
+
+    <div id="page-content" class="full-width">
+        <button id="sidebar-toggle-btn">☰</button>
+
+        <main class="container">
+            <div class="main-header">
+                <h1>Repositorio de Base de Datos II 🗃️</h1>
+                <p>Seguimiento de mi progreso a lo largo de 16 semanas.</p>
+            </div>
+            <div class="grid-semanas">
+                <div class="card"><a href="Semana-01/">Semana 1</a></div>
+                <div class="card"><a href="Semana-02/">Semana 2</a></div>
+                <div class="card"><a href="Semana-03/">Semana 3</a></div>
+                <div class="card"><a href="Semana-04/">Semana 4</a></div>
+                <div class="card"><a href="Semana-05/">Semana 5</a></div>
+                <div class="card"><a href="Semana-06/">Semana 6</a></div>
+                <div class="card"><a href="Semana-07/">Semana 7</a></div>
+                <div class="card"><a href="Semana-08/">Semana 8</a></div>
+                <div class="card"><a href="Semana-09/">Semana 9</a></div>
+                <div class="card"><a href="Semana-10/">Semana 10</a></div>
+                <div class="card"><a href="Semana-11/">Semana 11</a></div>
+                <div class="card"><a href="Semana-12/">Semana 12</a></div>
+                <div class="card"><a href="Semana-13/">Semana 13</a></div>
+                <div class="card"><a href="Semana-14/">Semana 14</a></div>
+                <div class="card"><a href="Semana-15/">Semana 15</a></div>
+                <div class="card"><a href="Semana-16/">Semana 16</a></div>
+            </div>
+        </main>
+        <footer class="main-footer">
+            <p>Repositorio Base de Datos II - 2025</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
